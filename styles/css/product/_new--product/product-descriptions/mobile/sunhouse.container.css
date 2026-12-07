@@ -1,0 +1,9 @@
+@media screen and (max-width: 1024px) {
+
+    /* .sunhouse-container-1-x-container--product-description-important-text { */
+    .container--product-description-important-text {
+        margin-top: 50px;
+        border-top: 0 /* Esse ajuste pode não ser positivo para alguns tipos de paginas - validar com calma depois */
+    }
+    
+}

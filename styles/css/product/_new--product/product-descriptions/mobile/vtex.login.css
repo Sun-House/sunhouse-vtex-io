@@ -1,7 +1,13 @@
 @media screen and (max-width: 1024px) {
     
+    /* Ajuste de margin-top para o container de texto da marca */
     body:not(:has(:global(.vtex-container-container--product-description-buy-together))) :global(.vtex-container-container--product-description-brand-text) {
         margin-top: 50px
+    }
+
+    /* Ajuste que remove a borda do topo mobile para o container de texto importante */
+    body:has(:global(.vtex-container-container--lp_banner-fulfill_v2)) :global(.vtex-flex-layout-0-x-flexRow--product-reviews) {
+        border-top: 0
     }
     
 }
