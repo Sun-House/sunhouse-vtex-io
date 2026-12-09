@@ -98,7 +98,7 @@
     border-radius: 50px;
     cursor: pointer;
     white-space: nowrap;
-    z-index: 99 !important;
+    /* z-index: 99 !important; */
     transition: all .3s ease-in-out
 }
 
